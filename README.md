@@ -1,12 +1,12 @@
-﻿# OpenCode 账号工具条（OpenCode Account Toolbar）
+﻿# OpenCode 多账号工具条（OpenCode Multi-Account Toolbar）
 
 一个 Windows 桌面置顶小工具：在多个 OpenCode 账号 / API Key 之间快速切换，并实时查看每个账号的 **5 小时、本周、本月剩余额度**。
 
 > 非官方第三方工具，与 OpenCode 官方无关。本仓库不包含任何真实账号、API Key、Cookie、浏览器配置或日志。
 
-![OpenCode 账号工具条界面截图（账号名已打码）](screenshot.png)
+![OpenCode 多账号工具条界面截图（账号名已打码）](screenshot.png)
 
-*截图：置顶的账号工具条，显示当前账号的 5 小时 / 本周 / 本月剩余额度；截图中的账号名已打码。*
+*截图：置顶的 OpenCode 多账号工具条，显示当前账号的 5 小时 / 本周 / 本月剩余额度；截图中的账号名已打码。*
 
 ## 功能特性
 
@@ -212,7 +212,7 @@ LICENSE               MIT 许可证
 
 ## English
 
-OpenCode Account Toolbar is a lightweight Windows tray-style floating toolbar for switching between multiple OpenCode accounts / API keys and watching their remaining quota (5-hour, weekly, monthly). It imports OpenCode Go credentials from OpenCode V2 or providers from `opencode.json`, stores account credentials locally with Windows DPAPI, queries quota in the background every 60 seconds, and gives each account an isolated Chrome profile for the OpenCode Console.
+OpenCode Multi-Account Toolbar is a lightweight Windows tray-style floating toolbar for switching between multiple OpenCode accounts / API keys and watching their remaining quota (5-hour, weekly, monthly). It imports OpenCode Go credentials from OpenCode V2 or providers from `opencode.json`, stores account credentials locally with Windows DPAPI, queries quota in the background every 60 seconds, and gives each account an isolated Chrome profile for the OpenCode Console.
 
 Requirements: Windows 10/11, Python 3.10+ with Tkinter (no third-party packages needed to run), optional Google Chrome. Run `start-toolbar.bat` or `pythonw toolbar.py`. Build a clean EXE with `pip install pyinstaller` and `python build.py` (no account data is embedded).
 

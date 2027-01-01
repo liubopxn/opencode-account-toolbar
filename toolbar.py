@@ -18,7 +18,7 @@ import tkinter as tk
 from tkinter import ttk, messagebox, simpledialog
 from pathlib import Path
 
-APP_NAME = "OpenCode Account Toolbar"
+APP_NAME = "OpenCode Multi-Account Toolbar"
 APP_DIR = Path(os.environ.get("APPDATA", str(Path.home()))) / "OpenCodeAccountToolbar"
 DATA_FILE = APP_DIR / "accounts.dat"
 # Each account gets its own Chrome profile so the console login follows the
