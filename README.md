@@ -1,8 +1,12 @@
-# OpenCode 账号工具条（OpenCode Account Toolbar）
+﻿# OpenCode 账号工具条（OpenCode Account Toolbar）
 
 一个 Windows 桌面置顶小工具：在多个 OpenCode 账号 / API Key 之间快速切换，并实时查看每个账号的 **5 小时、本周、本月剩余额度**。
 
 > 非官方第三方工具，与 OpenCode 官方无关。本仓库不包含任何真实账号、API Key、Cookie、浏览器配置或日志。
+
+![OpenCode 账号工具条界面截图（账号名已打码）](screenshot.png)
+
+*截图：置顶的账号工具条，显示当前账号的 5 小时 / 本周 / 本月剩余额度；截图中的账号名已打码。*
 
 ## 功能特性
 
@@ -171,6 +175,7 @@ python build.py
 toolbar.py            主程序（Tkinter 界面、切换逻辑、额度查询、控制台会话）
 build.py              可选的 PyInstaller 打包脚本（不包含账号数据）
 start-toolbar.bat     Windows 启动脚本
+screenshot.png         README 界面截图（账号名已打码）
 README.md             使用说明
 LICENSE               MIT 许可证
 .gitignore            忽略运行时数据与构建产物
