@@ -1,0 +1,29 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.pytest_cache/
+
+# PyInstaller / build output
+build/
+dist/
+release/
+*.spec
+*.exe
+*.zip
+
+# Local runtime data (never commit)
+accounts.dat
+accounts.portable.json
+settings.json
+lifecycle.log
+*.log
+browser/
+.config/
+.check/
+
+# Editors / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
